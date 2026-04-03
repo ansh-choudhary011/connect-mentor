@@ -1,0 +1,146 @@
+.role-selector {
+  padding: 20px;
+  background: #f8fbfb;
+  border-radius: 12px;
+  border: 2px solid #edf2f7;
+}
+
+.role-option {
+  background: white;
+  border: 2px solid #edf2f7;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.role-option:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 160, 176, 0.1);
+}
+
+.role-option.active {
+  border-color: #00a0b0;
+  background: #f0fafb;
+}
+
+.role-option .icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.role-option .text {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.form-row {
+  margin-bottom: 16px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+  color: #4a5568;
+  font-size: 0.9rem;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #edf2f7;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #00a0b0;
+  box-shadow: 0 0 0 3px rgba(0, 160, 176, 0.1);
+}
+
+.form-input::placeholder {
+  color: #a0aec0;
+}
+
+.space-y-4 > * + * {
+  margin-top: 1rem;
+}
+
+.grid {
+  display: grid;
+}
+
+.grid-cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.gap-4 {
+  gap: 1rem;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  max-width: 600px;
+  width: 100%;
+  margin: 2rem auto;
+}
+
+/* Login specific tweaks */
+.login-card {
+  max-width: 420px;
+  padding: 36px 28px;
+}
+
+.centered-btn {
+  display: block;
+  width: 60%;
+  margin: 22px auto 0;
+  text-align: center;
+  padding: 12px 18px;
+  font-size: 16px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(2,6,23,0.06);
+}
+
+.btn-primary {
+  background: #00a0b0;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #008a99;
+  transform: translateY(-1px);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}

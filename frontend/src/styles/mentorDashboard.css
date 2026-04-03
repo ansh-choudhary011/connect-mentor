@@ -1,0 +1,153 @@
+/* Styles for Mentor Dashboard - responsive, colorful and animated */
+:root{
+  --md-bg: #ffffff;
+  --md-muted: #6b7280;
+  --md-accent: #06b6d4; /* teal */
+  --md-accent-2: #0ea5a4; /* cyan */
+  --md-primary: #0f172a; /* dark */
+  --md-success: #059669;
+  --md-danger: #ef4444;
+  --md-card: #fbfdfe;
+  --md-border: #e6eef0;
+  --md-surface: #fafafa;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.mentor-dashboard .dashboard-wrap {
+  padding: 20px;
+  animation: fadeInUp 240ms ease;
+}
+
+.mentor-dashboard .top-nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.mentor-dashboard .top-nav .nav-btn {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--md-border);
+  background: transparent;
+  color: var(--md-primary);
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease, color 160ms ease;
+}
+.mentor-dashboard .top-nav .nav-btn:hover{ transform: translateY(-2px); box-shadow: 0 6px 18px rgba(6,22,26,0.06); }
+.mentor-dashboard .top-nav .nav-btn.active {
+  background: linear-gradient(90deg,var(--md-accent),var(--md-accent-2));
+  color: #fff !important;
+  box-shadow: 0 8px 28px rgba(14,165,164,0.18);
+}
+
+.mentor-dashboard .layout {
+  display: flex;
+  gap: 16px;
+}
+
+.mentor-dashboard aside.dashboard-aside {
+  width: 260px;
+  background: var(--md-surface);
+  border: 1px solid #eee;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.mentor-dashboard aside.dashboard-aside .sidebar-btn {
+  width: 100%;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 8px;
+  border: 1px solid #eaeff0;
+  background: #fff;
+  color: var(--md-primary);
+  cursor: pointer;
+  transition: background 160ms ease, transform 120ms ease, box-shadow 160ms ease;
+}
+.mentor-dashboard aside.dashboard-aside .sidebar-btn:hover{ transform: translateX(4px); box-shadow: 0 8px 20px rgba(2,6,23,0.04);} 
+.mentor-dashboard aside.dashboard-aside .sidebar-btn.active {
+  background: linear-gradient(90deg,var(--md-accent-2),var(--md-accent));
+  color: #fff !important;
+  border: none !important;
+  box-shadow: 0 10px 36px rgba(6,182,212,0.12);
+}
+
+.mentor-dashboard main.dashboard-main {
+  flex: 1;
+}
+
+.mentor-dashboard .btn-primary {
+  background: linear-gradient(90deg,var(--md-accent),var(--md-accent-2));
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 140ms ease, box-shadow 140ms ease, opacity 120ms ease;
+}
+.mentor-dashboard .btn-primary:hover{ transform: translateY(-2px); box-shadow: 0 8px 20px rgba(6,182,212,0.14);}
+.mentor-dashboard .btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Overview grid responsiveness with accent cards */
+.mentor-dashboard .overview-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.mentor-dashboard .overview-card{ padding:12px; border-radius:10px; background:var(--md-card); border:1px solid var(--md-border); transition: transform 160ms ease, box-shadow 160ms ease; }
+.mentor-dashboard .overview-card:hover{ transform: translateY(-6px); box-shadow: 0 12px 30px rgba(15,23,42,0.06); }
+
+@media (max-width: 900px) {
+  .mentor-dashboard .overview-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .mentor-dashboard aside.dashboard-aside {
+    width: 100%;
+  }
+  .mentor-dashboard .layout {
+    flex-direction: column;
+  }
+}
+@media (max-width: 480px) {
+  .mentor-dashboard .overview-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Improve tables and cards */
+.mentor-dashboard table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.mentor-dashboard table th, .mentor-dashboard table td {
+  padding: 8px;
+  border-bottom: 1px solid #fafafa;
+}
+
+.mentor-dashboard .detail-panel {
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  background: #fff;
+  animation: fadeInUp 200ms ease;
+}
+
+.mentor-dashboard .muted { color: var(--md-muted); font-size: 13px; }
+
+/* small floating badge */
+.mentor-dashboard .badge { background: var(--md-danger); color: #fff; padding: 2px 8px; border-radius: 12px; font-size: 12px; }
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .mentor-dashboard * { transition: none !important; animation: none !important; }
+}
