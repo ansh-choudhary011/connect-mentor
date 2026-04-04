@@ -42,7 +42,7 @@ The aim of this platform is to make mentorship easily accessible so that student
 
 ## Future Enhancements
 
-- 🎥 Video call integration  
-- ⭐ Mentor rating & review system  
-- 🤖 AI-based mentor recommendations  
+- Video call integration  
+- Mentor rating & review system  
+- AI-based mentor recommendations  
 
